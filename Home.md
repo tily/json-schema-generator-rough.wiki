@@ -2,7 +2,7 @@ Welcome to the json-schema-generator-rough wiki!
 
 ## Memo (20180101)
 
-```
+```ruby
 =begin
 {
   type: object
